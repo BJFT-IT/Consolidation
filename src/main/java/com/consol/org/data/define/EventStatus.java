@@ -1,0 +1,32 @@
+package com.consol.org.data.define;
+
+public enum EventStatus {
+    RESERVED,
+    LIFTED,
+    CANCELLED,
+    CREATED,
+    UPDATED,
+    DELETED,
+    ALL_DELETED,
+    USER_ROLES_UPDATED,
+    GROUP_ROLES_UPDATED,
+    VALIDATE,
+    ACTIVATED,
+    DECLINED,
+    DELIVERED,
+    FINISHED,
+    VERIFIED,
+    SENT,
+    REPLAY,
+    CALLBACK,
+    SUPPLIED,
+    ADJUSTED,
+    RECHARGED,
+    RESET,
+    LAUNCHED,
+    BLOCKED,
+    UNBLOCKED,
+    INTERRUPTED,
+    DISCHARGED,
+    CHECKED
+}
