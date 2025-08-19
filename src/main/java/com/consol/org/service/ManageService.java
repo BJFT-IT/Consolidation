@@ -13,6 +13,7 @@ import com.consol.org.utility.BjftUtils;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
+import javax.annotation.PostConstruct;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -35,6 +36,19 @@ public class ManageService implements Imanage{
         this.makeReservationRepository = makeReservationRepository;
         this.transactionRepository = transactionRepository;
         this.subscriptionHistoryRepository = subscriptionHistoryRepository;
+    }
+
+    @PostConstruct
+    private void init(){
+        log.info("------------------------START--------------------------\n\n");
+        InjectAmountRequest request = new InjectAmountRequest();
+        //request.setTransactionNoBefore("139735788513719360"); //prod
+        request.setTransactionNoBefore("139385176961376458"); //test
+        request.setModelTrxWidthdrawal("138890124045173461");
+        request.setPrincipalAjustment(false);
+        request.setAmount(new BigDecimal(500000));
+        this.injectAmount(request);
+        log.info("------------------------END--------------------------\n\n");
     }
 
     @Override

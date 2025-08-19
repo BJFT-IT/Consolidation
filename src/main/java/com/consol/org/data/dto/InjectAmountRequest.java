@@ -7,7 +7,7 @@ import java.math.BigDecimal;
 
 @Data
 public class InjectAmountRequest {
-    private String transactionNoBefore;
+    private String transactionNoBefore; //139735788513719360
     private BigDecimal amount;
     private boolean principalAjustment;
     @JsonIgnore //139592509318550167
